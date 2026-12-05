@@ -1,0 +1,197 @@
+/**
+ * Catálogo de Geografia 3D: submatérias e projetos, na ordem da lista geral (1 a 119).
+ * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
+ * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
+ */
+import type { MateriaCatalogo } from './tipos-catalogo';
+
+export const MATERIA: MateriaCatalogo = {
+  "id": "geografia",
+  "nome": "Geografia",
+  "chamada": [
+    "O planeta ",
+    "por dentro e por fora",
+    "."
+  ],
+  "frase": "Camadas da Terra, relevo, clima, cartografia e o espaço construído pelas pessoas, em mapas e paisagens 3D.",
+  "submaterias": [
+    {
+      "slug": "planeta-terra",
+      "nome": "Planeta Terra",
+      "descricao": "Camadas da Terra, placas tectônicas, vulcões, relevo, rochas e solo.",
+      "projetos": [
+        {
+          "numero": 49,
+          "slug": "camadas-da-terra",
+          "titulo": "Camadas da Terra",
+          "descricao": "Corte o globo e veja crosta, manto e núcleo."
+        },
+        {
+          "numero": 50,
+          "slug": "placas-tectonicas",
+          "titulo": "Placas tectônicas",
+          "descricao": "Montanhas, terremotos e tsunamis."
+        },
+        {
+          "numero": 51,
+          "slug": "vulcoes",
+          "titulo": "Vulcões",
+          "descricao": "Vulcão em corte, erupção e tipos de vulcão."
+        },
+        {
+          "numero": 52,
+          "slug": "deriva-continental",
+          "titulo": "Deriva continental",
+          "descricao": "Da Pangeia até hoje, numa linha do tempo."
+        },
+        {
+          "numero": 53,
+          "slug": "formas-de-relevo",
+          "titulo": "Formas de relevo",
+          "descricao": "Planalto, planície, depressão, montanha, chapada e serra, com voo sobre o terreno."
+        },
+        {
+          "numero": 54,
+          "slug": "agentes-do-relevo",
+          "titulo": "Agentes do relevo",
+          "descricao": "Erosão por água, vento e geleiras, acelerada no tempo."
+        },
+        {
+          "numero": 55,
+          "slug": "tipos-de-rocha-e-ciclo-das-rochas",
+          "titulo": "Rochas e ciclo das rochas",
+          "descricao": "Ígneas, sedimentares e metamórficas."
+        },
+        {
+          "numero": 56,
+          "slug": "solo",
+          "titulo": "Solo",
+          "descricao": "Horizontes do solo e formação de voçorocas."
+        }
+      ]
+    },
+    {
+      "slug": "agua-e-clima",
+      "nome": "Água e clima",
+      "descricao": "Ciclo da água, bacias hidrográficas, massas de ar, atmosfera e correntes marítimas.",
+      "projetos": [
+        {
+          "numero": 57,
+          "slug": "ciclo-da-agua",
+          "titulo": "Ciclo da água",
+          "descricao": "Evaporação, condensação, chuva e infiltração."
+        },
+        {
+          "numero": 58,
+          "slug": "bacias-hidrograficas",
+          "titulo": "Bacias hidrográficas",
+          "descricao": "Nascente, afluentes e foz, com as bacias brasileiras."
+        },
+        {
+          "numero": 59,
+          "slug": "massas-de-ar-frentes-e-chuvas",
+          "titulo": "Massas de ar, frentes e chuvas",
+          "descricao": "Frentes frias e chuvas orográficas e convectivas."
+        },
+        {
+          "numero": 60,
+          "slug": "camadas-da-atmosfera-e-efeito-estufa",
+          "titulo": "Atmosfera e efeito estufa",
+          "descricao": "Camadas da atmosfera e o efeito estufa animado."
+        },
+        {
+          "numero": 61,
+          "slug": "correntes-maritimas-e-el-nino",
+          "titulo": "Correntes marítimas e El Niño",
+          "descricao": "Como o oceano espalha calor pelo planeta."
+        }
+      ]
+    },
+    {
+      "slug": "cartografia",
+      "nome": "Cartografia",
+      "descricao": "Globo, coordenadas, fusos horários, projeções, curvas de nível e orientação.",
+      "projetos": [
+        {
+          "numero": 62,
+          "slug": "globo-interativo",
+          "titulo": "Globo interativo",
+          "descricao": "Latitude, longitude e fusos horários."
+        },
+        {
+          "numero": 63,
+          "slug": "projecoes-cartograficas",
+          "titulo": "Projeções cartográficas",
+          "descricao": "Descasque o globo e compare Mercator, Peters e outras."
+        },
+        {
+          "numero": 64,
+          "slug": "curvas-de-nivel",
+          "titulo": "Curvas de nível",
+          "descricao": "Do mapa topográfico ao relevo 3D, e de volta."
+        },
+        {
+          "numero": 65,
+          "slug": "pontos-cardeais-e-rosa-dos-ventos",
+          "titulo": "Pontos cardeais e rosa dos ventos",
+          "descricao": "Orientação pelo Sol e pela bússola."
+        }
+      ]
+    },
+    {
+      "slug": "espaco-humano",
+      "nome": "Espaço humano",
+      "descricao": "Campo e cidade, agricultura, indústria, energia, impactos ambientais e as regiões do Brasil.",
+      "projetos": [
+        {
+          "numero": 66,
+          "slug": "campo-e-cidade",
+          "titulo": "Campo e cidade",
+          "descricao": "Uma paisagem que se transforma com o tempo."
+        },
+        {
+          "numero": 67,
+          "slug": "evolucao-de-uma-cidade",
+          "titulo": "Evolução de uma cidade",
+          "descricao": "Urbanização e mobilidade."
+        },
+        {
+          "numero": 68,
+          "slug": "fazenda-agricultura-e-agronegocio",
+          "titulo": "Fazenda 3D",
+          "descricao": "Agricultura familiar e agronegócio lado a lado."
+        },
+        {
+          "numero": 69,
+          "slug": "industria",
+          "titulo": "Indústria",
+          "descricao": "Da Revolução Industrial à Indústria 4.0."
+        },
+        {
+          "numero": 70,
+          "slug": "matriz-energetica-do-brasil",
+          "titulo": "Matriz energética do Brasil",
+          "descricao": "Fontes de energia no mapa 3D."
+        },
+        {
+          "numero": 71,
+          "slug": "impactos-ambientais",
+          "titulo": "Impactos ambientais",
+          "descricao": "Desmatamento, assoreamento e ilha de calor, antes e depois."
+        },
+        {
+          "numero": 72,
+          "slug": "piramide-etaria",
+          "titulo": "Pirâmide etária",
+          "descricao": "A população do Brasil mudando ao longo das décadas."
+        },
+        {
+          "numero": 73,
+          "slug": "regioes-do-brasil",
+          "titulo": "Regiões do Brasil",
+          "descricao": "Relevo, clima, vegetação e economia em camadas."
+        }
+      ]
+    }
+  ]
+};
