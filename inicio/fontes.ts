@@ -1,5 +1,3 @@
-/** Fontes de Geografia 3D (só as que esta matéria usa; ficam guardadas para uso offline). */
-import '@fontsource-variable/atkinson-hyperlegible-next';
-import '@fontsource-variable/atkinson-hyperlegible-mono';
+/** Fontes de Geografia 3D: Figtree no texto e Source Serif 4 nos títulos (guardadas para uso offline). */
+import '@fontsource-variable/figtree';
 import '@fontsource-variable/source-serif-4';
-import '@fontsource-variable/sofia-sans-condensed';
