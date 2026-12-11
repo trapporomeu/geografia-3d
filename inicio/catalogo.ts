@@ -1,5 +1,5 @@
 /**
- * Catálogo de Geografia 3D: submatérias e projetos, na ordem da lista geral (1 a 232; do 120 em diante, os temas acrescentados depois; "medio": ensino médio).
+ * Catálogo de Geografia 3D: submatérias e projetos, na ordem da lista geral (1 a 323; do 120 em diante, os temas acrescentados depois).
  * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
  * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
  */
@@ -130,6 +130,61 @@ export const MATERIA: MateriaCatalogo = {
           "descricao": "Equatorial, tropical, desértico, temperado e polar."
         },
         {
+          "numero": 140,
+          "slug": "aguas-subterraneas",
+          "titulo": "Águas subterrâneas e aquíferos",
+          "descricao": "A água guardada debaixo do chão e o poço que a alcança."
+        },
+        {
+          "numero": 202,
+          "slug": "mudancas-climaticas",
+          "titulo": "Mudanças climáticas",
+          "descricao": "Aquecimento global: causas, efeitos e acordos."
+        },
+        {
+          "numero": 270,
+          "slug": "rios-do-brasil",
+          "titulo": "Rios do Brasil",
+          "descricao": "Amazonas, São Francisco, Paraná: as grandes bacias brasileiras."
+        },
+        {
+          "numero": 271,
+          "slug": "climas-do-brasil",
+          "titulo": "Climas do Brasil",
+          "descricao": "Equatorial, tropical, semiárido e subtropical no mapa."
+        },
+        {
+          "numero": 272,
+          "slug": "tempo-e-estacao-meteorologica",
+          "titulo": "Tempo e estação meteorológica",
+          "descricao": "Termômetro, barômetro, pluviômetro e a previsão do tempo."
+        },
+        {
+          "numero": 273,
+          "slug": "geleiras",
+          "titulo": "Geleiras e calotas polares",
+          "descricao": "O gelo que esculpe montanhas e guarda água doce."
+        },
+        {
+          "numero": 274,
+          "slug": "litoral-e-oceanos",
+          "titulo": "Litoral brasileiro e Amazônia Azul",
+          "descricao": "Praias, falésias, ilhas e o mar que pertence ao Brasil."
+        },
+        {
+          "numero": 275,
+          "slug": "desastres-naturais",
+          "titulo": "Desastres naturais no Brasil",
+          "descricao": "Enchentes, deslizamentos e secas: causas e prevenção."
+        }
+      ]
+    },
+    {
+      "slug": "vegetacao-e-biomas",
+      "nome": "Vegetação e biomas",
+      "descricao": "Florestas, cerrados, caatinga, campos e as formações vegetais do mundo.",
+      "projetos": [
+        {
           "numero": 138,
           "slug": "biomas-do-mundo",
           "titulo": "Biomas do mundo",
@@ -142,17 +197,70 @@ export const MATERIA: MateriaCatalogo = {
           "descricao": "Relevo, clima e vegetação juntos nas paisagens do Brasil."
         },
         {
-          "numero": 140,
-          "slug": "aguas-subterraneas",
-          "titulo": "Águas subterrâneas e aquíferos",
-          "descricao": "A água guardada debaixo do chão e o poço que a alcança."
+          "numero": 259,
+          "slug": "floresta-amazonica",
+          "titulo": "Floresta Amazônica",
+          "descricao": "Os andares da floresta, do chão à copa das árvores."
         },
         {
-          "numero": 202,
-          "slug": "mudancas-climaticas",
-          "titulo": "Mudanças climáticas",
-          "descricao": "Aquecimento global: causas, efeitos e acordos.",
-          "medio": true
+          "numero": 260,
+          "slug": "mata-atlantica",
+          "titulo": "Mata Atlântica",
+          "descricao": "A floresta do litoral e o pouco que restou dela."
+        },
+        {
+          "numero": 261,
+          "slug": "cerrado",
+          "titulo": "Cerrado",
+          "descricao": "Árvores tortas, raízes fundas e o berço das águas."
+        },
+        {
+          "numero": 262,
+          "slug": "caatinga",
+          "titulo": "Caatinga",
+          "descricao": "A vegetação do Semiárido na seca e na chuva."
+        },
+        {
+          "numero": 263,
+          "slug": "pantanal",
+          "titulo": "Pantanal",
+          "descricao": "A planície que alaga e seca todo ano."
+        },
+        {
+          "numero": 264,
+          "slug": "pampa",
+          "titulo": "Pampa",
+          "descricao": "Os campos do Sul do Brasil."
+        },
+        {
+          "numero": 265,
+          "slug": "mata-de-araucarias",
+          "titulo": "Mata de Araucárias",
+          "descricao": "O pinheiro-do-paraná e as florestas do planalto sul."
+        },
+        {
+          "numero": 266,
+          "slug": "manguezal-e-restinga",
+          "titulo": "Manguezal e restinga",
+          "descricao": "A vegetação do encontro do rio com o mar."
+        },
+        {
+          "numero": 267,
+          "slug": "desertos",
+          "titulo": "Desertos",
+          "descricao": "Quentes e frios: a vida com pouca água."
+        },
+        {
+          "numero": 268,
+          "slug": "tundra-e-taiga",
+          "titulo": "Tundra e taiga",
+          "descricao": "As paisagens geladas do norte do planeta."
+        },
+        {
+          "numero": 269,
+          "slug": "savanas",
+          "titulo": "Savanas",
+          "descricao": "Os campos com árvores esparsas da África e da América."
         }
       ]
     },
@@ -196,6 +304,18 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "satelites-gps-e-imagens",
           "titulo": "Satélites, GPS e imagens",
           "descricao": "Como o GPS acha você e como se faz um mapa por satélite."
+        },
+        {
+          "numero": 276,
+          "slug": "planta-e-maquete",
+          "titulo": "Planta e maquete",
+          "descricao": "A sala de aula vista de cima, do 3D para o papel."
+        },
+        {
+          "numero": 277,
+          "slug": "mapas-tematicos",
+          "titulo": "Mapas temáticos e gráficos",
+          "descricao": "Mapas de população, clima e economia; como ler cada um."
         }
       ]
     },
@@ -310,22 +430,61 @@ export const MATERIA: MateriaCatalogo = {
           "numero": 203,
           "slug": "industrializacao-do-brasil",
           "titulo": "Industrialização do Brasil",
-          "descricao": "De Vargas aos dias de hoje: onde estão as fábricas.",
-          "medio": true
+          "descricao": "De Vargas aos dias de hoje: onde estão as fábricas."
         },
         {
           "numero": 204,
           "slug": "questao-agraria",
           "titulo": "Questão agrária no Brasil",
-          "descricao": "Concentração de terra, agronegócio e agricultura familiar.",
-          "medio": true
+          "descricao": "Concentração de terra, agronegócio e agricultura familiar."
         },
         {
           "numero": 205,
           "slug": "rede-urbana",
           "titulo": "Rede urbana e metrópoles",
-          "descricao": "Hierarquia das cidades e as metrópoles brasileiras.",
-          "medio": true
+          "descricao": "Hierarquia das cidades e as metrópoles brasileiras."
+        },
+        {
+          "numero": 278,
+          "slug": "estados-e-capitais",
+          "titulo": "Estados e capitais do Brasil",
+          "descricao": "As 27 unidades da federação no mapa."
+        },
+        {
+          "numero": 279,
+          "slug": "territorio-e-fronteiras",
+          "titulo": "Território e fronteiras do Brasil",
+          "descricao": "Limites, vizinhos e pontos extremos."
+        },
+        {
+          "numero": 280,
+          "slug": "agricultura-e-pecuaria",
+          "titulo": "Agricultura e pecuária",
+          "descricao": "Lavouras, criações e as máquinas do campo."
+        },
+        {
+          "numero": 281,
+          "slug": "saneamento-basico",
+          "titulo": "Saneamento básico",
+          "descricao": "Água tratada, esgoto e coleta de lixo na cidade."
+        },
+        {
+          "numero": 282,
+          "slug": "comercio-e-servicos",
+          "titulo": "Comércio e serviços",
+          "descricao": "Do mercado da esquina ao porto e à internet."
+        },
+        {
+          "numero": 283,
+          "slug": "povos-e-comunidades-tradicionais",
+          "titulo": "Povos e comunidades tradicionais",
+          "descricao": "Quilombolas, ribeirinhos, caiçaras e extrativistas."
+        },
+        {
+          "numero": 284,
+          "slug": "unidades-de-conservacao",
+          "titulo": "Unidades de conservação",
+          "descricao": "Parques, reservas e terras protegidas no Brasil."
         }
       ]
     },
