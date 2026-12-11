@@ -1,5 +1,5 @@
 /**
- * Catálogo de Geografia 3D: submatérias e projetos, na ordem da lista geral (1 a 169; do 120 em diante, os temas acrescentados depois).
+ * Catálogo de Geografia 3D: submatérias e projetos, na ordem da lista geral (1 a 232; do 120 em diante, os temas acrescentados depois; "medio": ensino médio).
  * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
  * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
  */
@@ -146,6 +146,13 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "aguas-subterraneas",
           "titulo": "Águas subterrâneas e aquíferos",
           "descricao": "A água guardada debaixo do chão e o poço que a alcança."
+        },
+        {
+          "numero": 202,
+          "slug": "mudancas-climaticas",
+          "titulo": "Mudanças climáticas",
+          "descricao": "Aquecimento global: causas, efeitos e acordos.",
+          "medio": true
         }
       ]
     },
@@ -268,6 +275,100 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "amazonia-e-desmatamento",
           "titulo": "Amazônia e desmatamento",
           "descricao": "A floresta, os rios voadores e o avanço do desmatamento."
+        },
+        {
+          "numero": 197,
+          "slug": "populacao-mundial-e-idh",
+          "titulo": "População mundial e IDH",
+          "descricao": "Onde vivem as pessoas e como se mede a qualidade de vida."
+        },
+        {
+          "numero": 198,
+          "slug": "urbanizacao",
+          "titulo": "Urbanização",
+          "descricao": "O crescimento das cidades e seus problemas."
+        },
+        {
+          "numero": 199,
+          "slug": "blocos-economicos",
+          "titulo": "Blocos econômicos",
+          "descricao": "Mercosul, União Europeia e outros acordos entre países."
+        },
+        {
+          "numero": 200,
+          "slug": "recursos-minerais",
+          "titulo": "Recursos minerais e mineração",
+          "descricao": "Do minério na rocha ao produto pronto, e os impactos."
+        },
+        {
+          "numero": 201,
+          "slug": "geopolitica",
+          "titulo": "Conflitos e geopolítica",
+          "descricao": "Fronteiras, disputas e conflitos do mundo atual."
+        },
+        {
+          "numero": 203,
+          "slug": "industrializacao-do-brasil",
+          "titulo": "Industrialização do Brasil",
+          "descricao": "De Vargas aos dias de hoje: onde estão as fábricas.",
+          "medio": true
+        },
+        {
+          "numero": 204,
+          "slug": "questao-agraria",
+          "titulo": "Questão agrária no Brasil",
+          "descricao": "Concentração de terra, agronegócio e agricultura familiar.",
+          "medio": true
+        },
+        {
+          "numero": 205,
+          "slug": "rede-urbana",
+          "titulo": "Rede urbana e metrópoles",
+          "descricao": "Hierarquia das cidades e as metrópoles brasileiras.",
+          "medio": true
+        }
+      ]
+    },
+    {
+      "slug": "regioes-do-mundo",
+      "nome": "Regiões do mundo",
+      "descricao": "Continentes e regiões: paisagens, população e economia.",
+      "projetos": [
+        {
+          "numero": 191,
+          "slug": "america-latina",
+          "titulo": "América Latina",
+          "descricao": "Paisagens, povos e economia do México à Patagônia."
+        },
+        {
+          "numero": 192,
+          "slug": "america-anglo-saxonica",
+          "titulo": "América Anglo-Saxônica",
+          "descricao": "Estados Unidos e Canadá."
+        },
+        {
+          "numero": 193,
+          "slug": "europa",
+          "titulo": "Europa",
+          "descricao": "Relevo, países e a União Europeia."
+        },
+        {
+          "numero": 194,
+          "slug": "africa",
+          "titulo": "África",
+          "descricao": "Do Saara às savanas: diversidade e história do continente."
+        },
+        {
+          "numero": 195,
+          "slug": "asia",
+          "titulo": "Ásia",
+          "descricao": "Do Himalaia às megacidades: o continente mais populoso."
+        },
+        {
+          "numero": 196,
+          "slug": "oceania",
+          "titulo": "Oceania",
+          "descricao": "Austrália, Nova Zelândia e as ilhas do Pacífico."
         }
       ]
     }
