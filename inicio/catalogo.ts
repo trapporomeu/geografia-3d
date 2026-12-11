@@ -1,5 +1,5 @@
 /**
- * Catálogo de Geografia 3D: submatérias e projetos, na ordem da lista geral (1 a 119).
+ * Catálogo de Geografia 3D: submatérias e projetos, na ordem da lista geral (1 a 169; do 120 em diante, os temas acrescentados depois).
  * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
  * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
  */
@@ -67,6 +67,24 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "solo",
           "titulo": "Solo",
           "descricao": "Horizontes do solo e formação de voçorocas."
+        },
+        {
+          "numero": 134,
+          "slug": "terremotos-e-tsunamis",
+          "titulo": "Terremotos e tsunamis",
+          "descricao": "O tremor que nasce no encontro das placas e a onda que ele empurra."
+        },
+        {
+          "numero": 135,
+          "slug": "relevo-do-brasil",
+          "titulo": "Relevo do Brasil",
+          "descricao": "Planaltos, planícies e depressões do território brasileiro."
+        },
+        {
+          "numero": 136,
+          "slug": "continentes-e-oceanos",
+          "titulo": "Continentes e oceanos",
+          "descricao": "Os seis continentes e os cinco oceanos no globo."
         }
       ]
     },
@@ -104,6 +122,30 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "correntes-maritimas-e-el-nino",
           "titulo": "Correntes marítimas e El Niño",
           "descricao": "Como o oceano espalha calor pelo planeta."
+        },
+        {
+          "numero": 137,
+          "slug": "climas-do-mundo",
+          "titulo": "Climas do mundo",
+          "descricao": "Equatorial, tropical, desértico, temperado e polar."
+        },
+        {
+          "numero": 138,
+          "slug": "biomas-do-mundo",
+          "titulo": "Biomas do mundo",
+          "descricao": "Florestas, savanas, desertos, tundra: a vegetação de cada clima."
+        },
+        {
+          "numero": 139,
+          "slug": "dominios-morfoclimaticos",
+          "titulo": "Domínios morfoclimáticos",
+          "descricao": "Relevo, clima e vegetação juntos nas paisagens do Brasil."
+        },
+        {
+          "numero": 140,
+          "slug": "aguas-subterraneas",
+          "titulo": "Águas subterrâneas e aquíferos",
+          "descricao": "A água guardada debaixo do chão e o poço que a alcança."
         }
       ]
     },
@@ -135,6 +177,18 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "pontos-cardeais-e-rosa-dos-ventos",
           "titulo": "Pontos cardeais e rosa dos ventos",
           "descricao": "Orientação pelo Sol e pela bússola."
+        },
+        {
+          "numero": 141,
+          "slug": "escala-de-mapas",
+          "titulo": "Escala e leitura de mapas",
+          "descricao": "Escala, legenda e como medir distâncias no mapa."
+        },
+        {
+          "numero": 142,
+          "slug": "satelites-gps-e-imagens",
+          "titulo": "Satélites, GPS e imagens",
+          "descricao": "Como o GPS acha você e como se faz um mapa por satélite."
         }
       ]
     },
@@ -190,6 +244,30 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "regioes-do-brasil",
           "titulo": "Regiões do Brasil",
           "descricao": "Relevo, clima, vegetação e economia em camadas."
+        },
+        {
+          "numero": 143,
+          "slug": "migracoes",
+          "titulo": "Migrações",
+          "descricao": "Quem sai, para onde vai e por quê."
+        },
+        {
+          "numero": 144,
+          "slug": "transportes-e-globalizacao",
+          "titulo": "Transportes e globalização",
+          "descricao": "Portos, rodovias, ferrovias e o caminho de um produto pelo mundo."
+        },
+        {
+          "numero": 145,
+          "slug": "lixo-e-reciclagem",
+          "titulo": "Lixo e reciclagem",
+          "descricao": "Do lixão ao aterro sanitário e à coleta seletiva."
+        },
+        {
+          "numero": 146,
+          "slug": "amazonia-e-desmatamento",
+          "titulo": "Amazônia e desmatamento",
+          "descricao": "A floresta, os rios voadores e o avanço do desmatamento."
         }
       ]
     }
