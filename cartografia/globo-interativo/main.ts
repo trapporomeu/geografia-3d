@@ -271,20 +271,6 @@ ferramenta('nomes').addEventListener('click', () => {
   nomes = !nomes;
   atualizar();
 });
-ferramenta('recomecar').addEventListener('click', () => {
-  palco.selecionar(null);
-  palco.isolar(null);
-  escondidas.clear();
-  nomes = !telaPequena();
-  g.terra.rotation.y = 0;
-  giro.definir(false);
-  deslizaHora.definir(12);
-  seletor.value = '0';
-  lugar = LUGARES[0];
-  g.marcar(lugar);
-  mudarModo(modo);
-  olharPara(-12, -50);
-});
 
 const painel = document.querySelector<HTMLElement>('.partes')!;
 function abrirLista(sim: boolean): void {
