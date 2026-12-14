@@ -26,6 +26,7 @@ import { PARTES, TIPO_TEXTO, parte } from './partes';
 import { deslizante, grupo, icone, interruptor } from './controles';
 import { movimentoReduzido, mudar, temaEscuro } from './preferencias';
 import { R, coordenadas, criarGlobo, ponto, type Lugar } from './terra';
+import { dicaQueSome } from './dica';
 
 type Modo = 'linhas' | 'fusos';
 const telaPequena = (): boolean => matchMedia('(max-width: 820px)').matches;
@@ -383,3 +384,5 @@ olharPara(-12, -50, false);
 if (capa) new ResizeObserver(() => olharPara(-12, -50, false)).observe(document.getElementById('palco')!);
 // A fonte das horas dos fusos chega depois: redesenha quando ela estiver pronta.
 void document.fonts.ready.then(() => g.desenharFusos(utc));
+
+dicaQueSome(document.getElementById('palco')!);
