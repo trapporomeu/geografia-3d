@@ -78,7 +78,6 @@ const LUGARES: Lugar[] = [
 
 // ---------- Estado ----------
 let modo: Modo = 'linhas';
-let nomes = true;
 let utc = 12;
 let girando = false;
 let lugar = LUGARES[0];
@@ -267,10 +266,6 @@ document.querySelector('.troca')!.addEventListener('keydown', (e) => {
 
 // ---------- Ferramentas ----------
 const ferramenta = (acao: string): HTMLButtonElement => document.querySelector(`.ferramenta[data-acao="${acao}"]`)!;
-ferramenta('nomes').addEventListener('click', () => {
-  nomes = !nomes;
-  atualizar();
-});
 
 const painel = document.querySelector<HTMLElement>('.partes')!;
 function abrirLista(sim: boolean): void {
@@ -281,8 +276,6 @@ ferramenta('partes').addEventListener('click', () => abrirLista(!painel.classLis
 document.querySelector('.partes-fechar')!.addEventListener('click', () => abrirLista(false));
 
 function atualizar(): void {
-  ferramenta('nomes').setAttribute('aria-pressed', String(nomes));
-  palco.mostrarRotulos(nomes);
   for (const p of PARTES) {
     const l = linhas.get(p.id)!;
     const tem = existe(p.id);
@@ -361,7 +354,6 @@ palco.aoQuadro((dt) => {
 });
 
 // Começa com o Brasil de frente. No celular, só os pontos, para não cobrir o globo.
-nomes = !telaPequena();
 g.marcar(lugar);
 g.desenharFusos(utc);
 g.posicionarSol(utc);

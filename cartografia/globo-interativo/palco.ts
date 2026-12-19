@@ -44,7 +44,6 @@ export interface Palco {
   isolar(id: string | null): void;
   mostrarParte(id: string, sim: boolean): void;
   /** Com false, os botões das peças mostram só o ponto, sem o nome. */
-  mostrarRotulos(sim: boolean): void;
   /** A âncora do nome de uma peça (pode ser movida a cada quadro). */
   ancora(id: string): THREE.Vector3 | undefined;
   /** Esconde o nome quando este teste diz que o ponto (no mundo) está escondido. */
@@ -326,7 +325,6 @@ export function criarPalco(host: HTMLElement): Palco {
     mostrarParte: (id, sim) => {
       for (const p of pecas) if (p.id === id) p.objeto.visible = sim;
     },
-    mostrarRotulos: (sim) => void camadaRotulos.classList.toggle('so-pontos', !sim),
     ancora: (id) => pecas.find((p) => p.id === id)?.ancora,
     ocultarRotuloSe: (f) => void (oculto = f),
     enquadrar,
